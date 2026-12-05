@@ -1,7 +1,24 @@
 {
-  "updatedAt": "2026-11-28T20:42:39+09:00",
+  "updatedAt": "2026-12-05T20:50:08+09:00",
   "note": "auto-draw 조회 검증용 누적 이력 (Pages/FCM/엑셀과 무관)",
   "items": [
+    {
+      "drawNo": 1253,
+      "win6": [
+        6,
+        12,
+        16,
+        20,
+        32,
+        41
+      ],
+      "bonus": 18,
+      "date": "2026.12.05",
+      "fetchedAt": "2026-12-05T20:50:08+09:00",
+      "attempts": 1,
+      "manualMatch": "미입력",
+      "source": "dhlottery"
+    },
     {
       "drawNo": 1252,
       "win6": [
